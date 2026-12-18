@@ -1,5 +1,12 @@
 import AppKit
 
+#if !compiler(>=6.2)
+final class NSGlassEffectView: NSView {
+    var contentView: NSView?
+    var cornerRadius: CGFloat = 0
+}
+#endif
+
 enum Metrics {
     static let padding: CGFloat = 6
     static let spacing: CGFloat = 4
